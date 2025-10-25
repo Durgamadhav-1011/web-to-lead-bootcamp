@@ -48,3 +48,9 @@ form{
     padding: 15px;
 
 }
+.g-recaptcha{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+}

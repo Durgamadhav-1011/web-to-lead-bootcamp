@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>web to Lead From</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://www.google.com/recaptcha/api.js"></script>
     <script src="script.js"></script>
 </head>
 <body>
@@ -14,10 +15,11 @@
     method="POST"
     onsubmit="beforesubmit()"
     >
-
+    <input type=hidden name='captcha_settings' value='{"keyname":"webToleadBootcamp","fallback":"true","orgId":"00DQy00000NgXAP","ts":""}'>
     <input type=hidden name="oid" value="00DQy00000NgXAP">
     <input type=hidden name="retURL" value="https://durgamadhav-1011.github.io/web-to-lead-bootcamp/thanks.html">
     <input type="hidden" name="Lead_Date__c" class = "outputdate">
+    
 
     <!--  ----------------------------------------------------------------------  -->
     <!--  NOTE: These fields are optional debugging elements. Please uncomment    -->
@@ -40,6 +42,8 @@
     <!--<Lead Date:<span class="dateInput dateOnlyInput"><input  id="00NQy00001KJjob" name="00NQy00001KJjob" size="12" type="text" /></span><br>-->
 
     <input type="submit" name="submit" class="submit">
+
+    <div class="g-recaptcha" data-sitekey="6LcTsvYrAAAAAEjAqCK5AHT3whW8Z1ZboifNXnV_"></div><br>
 
     </form>
 
