@@ -1,9 +1,16 @@
-function beforesubmit(){
-    let outputdate = document.querySelector(".outputdate");
-    let inputdate = document.querySelector(".inputdate");
-    console.log("inputdate.value", inputdate.value);
-    let formattedDate = new Date(inputdate.value).toLocaleDateString("en-IN");
-    outputdate.value = formattedDate;
+let captchachecked = false;
+function beforesubmit(event){
+    if(captchachecked){
+        let outputdate = document.querySelector(".outputdate");
+        let inputdate = document.querySelector(".inputdate");
+        console.log("inputdate.value", inputdate.value);
+        let formattedDate = new Date(inputdate.value).toLocaleDateString("en-IN");
+        outputdate.value = formattedDate;
+    }else{
+        alert("Please verify that you are not a robot.");
+        event.preventDefault();
+    }
+    
 }
 
 function timestamp() { 
@@ -15,3 +22,7 @@ function timestamp() {
      } 
     } 
     setInterval(timestamp, 500); 
+
+function captchasuccess(){
+    captchachecked = true;
+}
