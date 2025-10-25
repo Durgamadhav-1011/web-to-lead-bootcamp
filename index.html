@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>web to Lead From</title>
     <link rel="stylesheet" href="style.css">
-    <script src="https://www.google.com/recaptcha/script.js"></script>
+    <script src="https://www.google.com/recaptcha/api.js"></script>
     <script src="script.js"></script>
 </head>
 <body>
@@ -13,7 +13,7 @@
 
     <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00DQy00000NgXAP" 
     method="POST"
-    onsubmit="beforesubmit()"
+    onsubmit="beforesubmit(event)"
     >
     <input type=hidden name='captcha_settings' value='{"keyname":"webToleadBootcamp","fallback":"true","orgId":"00DQy00000NgXAP","ts":""}'>
     <input type=hidden name="oid" value="00DQy00000NgXAP">
