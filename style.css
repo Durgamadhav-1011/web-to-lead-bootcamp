@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    margin: 20px;
+    color: #333;
+}
+
+input,label{
+    display: block;
+    
+}
+
+label{
+    color:blue;
+}
+input{
+    width:100%;
+}
+
+.submit{
+    margin-top: 20px auto 0 auto;
+    width: 40%;
+    padding: 10px 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    align-self: center;
+}
+
+/* 
+margin top  buttom left right
+margin 15px 25px  10px  100px
+margin 15px  auto
+*/
+
+form{
+    min-width: 300px;
+    max-width: 500px;
+    margin: auto;
+    border: 5px solid black;
+    padding: 15px;
+
+}
